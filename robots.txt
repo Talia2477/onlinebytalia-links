@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://talia2477.github.io/onlinebytalia-links/sitemap.xml
